@@ -1,0 +1,188 @@
+/* ============================================================
+   KONARK INTERNATIONAL — DESIGN TOKENS
+   Brand palette: Navy Blue + Golden-Orange (Rising Sun)
+   Premium Global Recruitment, Hospitality & Workforce Solutions
+   ============================================================ */
+:root {
+  /* ---- PRIMARY: Navy Blue (from logo text) ---- */
+  --konark-navy: #0A2647;
+  --konark-navy-700: #0E2F5A;
+  --konark-navy-800: #081E3D;
+  --konark-navy-900: #051428;
+  --konark-navy-950: #030C1A;
+
+  /* ---- ACCENT: Golden-Orange (from logo rising sun) ---- */
+  --sun: #E8842C;
+  --sun-bright: #F59E0B;
+  --sun-300: #FBBF24;
+  --sun-400: #F59E0B;
+  --sun-500: #E8842C;
+  --sun-600: #D97706;
+  --sun-700: #B45309;
+  --sun-glow: rgba(232, 132, 44, 0.35);
+
+  /* Legacy aliases (kept so all existing CSS works seamlessly) */
+  --konark-green: var(--konark-navy);
+  --konark-green-700: var(--konark-navy-700);
+  --konark-green-800: var(--konark-navy-800);
+  --konark-green-900: var(--konark-navy-900);
+
+  /* Gold aliases mapped to sun accent */
+  --gold: var(--sun);
+  --gold-300: var(--sun-300);
+  --gold-400: var(--sun-400);
+  --gold-600: var(--sun-600);
+
+  /* ---- NEUTRALS ---- */
+  --ivory: #F7F5F0;
+  --ivory-200: #EFEDE6;
+  --ivory-300: #E5E2D8;
+  --charcoal: #0F172A;
+  --sand: #E8E4D9;
+  --sand-300: #DDD7C6;
+  --sage: #94A3B8;
+  --sage-200: #B0BCCB;
+
+  /* ---- WHITES / OPACITY ---- */
+  --white: #FFFFFF;
+  --white-75: rgba(255,255,255,0.75);
+  --white-60: rgba(255,255,255,0.60);
+  --white-40: rgba(255,255,255,0.40);
+  --white-20: rgba(255,255,255,0.20);
+  --white-10: rgba(255,255,255,0.10);
+  --white-05: rgba(255,255,255,0.05);
+
+  /* ---- INK ---- */
+  --ink: #0F172A;
+  --ink-soft: #334155;
+  --muted: #64748B;
+  --muted-light: #94A3B8;
+
+  /* ---- LINES ---- */
+  --line: rgba(10, 38, 71, 0.14);
+  --line-light: rgba(10, 38, 71, 0.08);
+  --line-white: rgba(255,255,255,0.16);
+
+  /* ---- FONTS ---- */
+  --font-display: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-body: "Manrope", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* ---- FLUID TYPE SCALE ---- */
+  --fs-hero: clamp(2.75rem, 8vw, 8.5rem);
+  --fs-h1: clamp(2.25rem, 5vw, 4.75rem);
+  --fs-h2: clamp(1.875rem, 3.8vw, 3.5rem);
+  --fs-h3: clamp(1.5rem, 2.5vw, 2.5rem);
+  --fs-h4: clamp(1.25rem, 1.8vw, 1.75rem);
+  --fs-lead: clamp(1.125rem, 1.4vw, 1.5rem);
+  --fs-body: clamp(1rem, 1.05vw, 1.125rem);
+  --fs-small: 0.875rem;
+  --fs-label: 0.75rem;
+  --fs-micro: 0.6875rem;
+
+  /* ---- TRACKING ---- */
+  --track-display: 0.01em;
+  --track-label: 0.28em;
+  --track-nav: 0.04em;
+
+  /* ---- SPACING ---- */
+  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem;
+  --space-4: 1rem; --space-5: 1.5rem; --space-6: 2rem;
+  --space-7: 3rem; --space-8: 4rem; --space-9: 6rem;
+  --space-10: 8rem; --space-11: 11rem; --space-12: 14rem;
+
+  /* ---- SECTION PADDING ---- */
+  --section-pad-y: clamp(4rem, 8vw, 8rem);
+  --section-pad-y-sm: clamp(2.75rem, 5vw, 5rem);
+
+  /* ---- RADIUS ---- */
+  --r-btn: 16px; --r-card: 20px; --r-card-lg: 24px;
+  --r-img: 20px; --r-img-lg: 28px; --r-pill: 100px;
+
+  /* ---- SHADOWS ---- */
+  --shadow-sm: 0 2px 10px rgba(10, 38, 71, 0.08);
+  --shadow-md: 0 12px 40px rgba(10, 38, 71, 0.12);
+  --shadow-lg: 0 30px 80px rgba(10, 38, 71, 0.18);
+  --shadow-navy: 0 20px 60px rgba(5, 20, 40, 0.30);
+  --shadow-sun: 0 8px 30px rgba(232, 132, 44, 0.25);
+
+  /* ---- LAYOUT ---- */
+  --container: 1440px;
+  --container-wide: 1600px;
+  --container-narrow: 980px;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --grid-cols: 12;
+  --grid-gap: clamp(1.5rem, 2.4vw, 2.5rem);
+
+  /* ---- MOTION ---- */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 0.3s; --dur: 0.5s; --dur-slow: 0.8s; --dur-slower: 1.2s;
+
+  /* ---- Z-INDEX ---- */
+  --z-cursor: 9999; --z-sticky-cta: 900; --z-header: 1000;
+  --z-overlay: 1100; --z-mobile-menu: 1200;
+
+  /* ---- HEADER ---- */
+  --header-h: 84px;
+  --header-h-scrolled: 68px;
+}
+
+/* ---- RESET & BASE ---- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { font-size: 16px; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; scroll-behavior: smooth; text-rendering: optimizeLegibility; }
+body { font-family: var(--font-body); font-size: var(--fs-body); font-weight: 400; line-height: 1.6; color: var(--ink); background: var(--ivory); overflow-x: hidden; }
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-display); font-weight: 500; line-height: 1.05; letter-spacing: var(--track-display); color: var(--konark-navy); }
+h1 { font-size: var(--fs-h1); }
+h2 { font-size: var(--fs-h2); }
+h3 { font-size: var(--fs-h3); }
+h4 { font-size: var(--fs-h4); font-weight: 600; }
+p { line-height: 1.65; }
+a { color: inherit; text-decoration: none; }
+img, video { max-width: 100%; display: block; }
+ul, ol { list-style: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+input, textarea, select { font-family: inherit; font-size: inherit; }
+
+/* ---- LABELS / EYEBROWS ---- */
+.label, .eyebrow { font-family: var(--font-body); font-size: var(--fs-label); font-weight: 600; letter-spacing: var(--track-label); text-transform: uppercase; color: var(--sun); }
+.label-light { color: var(--sun-300); }
+.label-ink { color: var(--konark-navy); }
+
+/* ---- CONTAINERS ---- */
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.container-wide { max-width: var(--container-wide); }
+.container-narrow { max-width: var(--container-narrow); }
+
+/* ---- SECTIONS ---- */
+.section { padding-block: var(--section-pad-y); }
+.section-sm { padding-block: var(--section-pad-y-sm); }
+
+/* ---- BACKGROUNDS ---- */
+.bg-ivory { background: var(--ivory); }
+.bg-navy { background: var(--konark-navy); color: var(--ivory); }
+.bg-navy-dark { background: var(--konark-navy-900); color: var(--ivory); }
+.bg-charcoal { background: var(--charcoal); color: var(--ivory); }
+.bg-sand { background: var(--sand); }
+.bg-sun { background: var(--sun); color: var(--konark-navy-900); }
+/* Legacy aliases */
+.bg-green { background: var(--konark-navy); color: var(--ivory); }
+.bg-green-dark { background: var(--konark-navy-900); color: var(--ivory); }
+
+/* ---- SELECTION & SCROLLBAR ---- */
+::selection { background: var(--sun); color: var(--konark-navy-900); }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--ivory-200); }
+::-webkit-scrollbar-thumb { background: var(--konark-navy); border-radius: 100px; border: 2px solid var(--ivory-200); }
+::-webkit-scrollbar-thumb:hover { background: var(--sun); }
+
+/* ---- FOCUS ---- */
+:focus-visible { outline: 2px solid var(--sun); outline-offset: 3px; border-radius: 2px; }
+
+/* ---- LINK UNDERLINE ---- */
+.link-underline { position: relative; display: inline-block; }
+.link-underline::after { content: ""; position: absolute; left: 0; bottom: -2px; width: 100%; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform var(--dur) var(--ease); }
+.link-underline:hover::after { transform: scaleX(1); transform-origin: left; }
+
+/* ---- SR ONLY ---- */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
